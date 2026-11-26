@@ -5,7 +5,7 @@
 ![Idioma](https://img.shields.io/badge/idioma-Portugu%C3%AAs%20(BR)-009c3b)
 ![Plataforma](https://img.shields.io/badge/plataforma-Nintendo%20DS-ce181e)
 ![Versão do jogo](https://img.shields.io/badge/vers%C3%A3o%20do%20jogo-USA-555)
-![Release](https://img.shields.io/github/v/release/0xdhx0/dragon-quest-9-ds-ptbr?include_prereleases&label=patch)
+![Release](https://img.shields.io/github/v/release/dhverso/dragon-quest-9-ds-ptbr?include_prereleases&label=patch)
 ![Uso](https://img.shields.io/badge/uso-n%C3%A3o--comercial-c0392b)
 
 Tradução de fã do **Dragon Quest IX: Sentinels of the Starry Skies** (Nintendo DS, versão americana).
@@ -124,7 +124,7 @@ Abra uma [issue](../../issues/new/choose) usando o formulário "Erro na traduç�
 
 ## 🙏 Créditos
 
-- **Tradução, revisão e ferramentas:** [0xdhx0](https://github.com/0xdhx0).
+- **Tradução, revisão e ferramentas:** [DHverso](https://github.com/dhverso).
 - **Documentação dos formatos do jogo:** projeto [DQIX](https://github.com/DQIX) (DQI-haX).
 - **Fontes livres** usadas no banner: Cinzel e Arimo (licença OFL).
 
