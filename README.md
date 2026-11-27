@@ -125,6 +125,7 @@ Abra uma [issue](../../issues/new/choose) usando o formulário "Erro na traduç�
 ## 🙏 Créditos
 
 - **Tradução, revisão e ferramentas:** [DHverso](https://github.com/dhverso).
+- **Acompanhe o DHverso:** [site](https://dhverso.com.br), [YouTube](https://www.youtube.com/@dhversobr) e [X](https://x.com/dhverso).
 - **Documentação dos formatos do jogo:** projeto [DQIX](https://github.com/DQIX) (DQI-haX).
 - **Fontes livres** usadas no banner: Cinzel e Arimo (licença OFL).
 
