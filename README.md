@@ -49,7 +49,7 @@ e um guia `LEIA-ME.txt`. Como aplicar: veja **💾 Instalação** abaixo.
   sotaques regionais do inglês viraram sotaques leves do Brasil (Pedravia gaúcha, Zere mineira, Porto Llaffan
   nordestino, Riacho da Losna carioca), e os convidados da Pousada que vêm de outros Dragon Quest falam como nos seus jogos.
 - **Gênero do herói:** as falas concordam com o herói ou a heroína (*"bem-vindo/bem-vinda"*, *"Guardião/Guardiã"*).
-- **Medidas no lugar:** todo texto foi medido pixel a pixel para caber nas caixas de fala (3 linhas) e nos menus do DS.
+- **Medidas no lugar:** as falas foram medidas pixel a pixel para caber na caixa do DS (3 linhas).
 - **Interface:** PV/PM/Nv no lugar de HP/MP/Lv, moeda com "O" de ouro, artigos e gênero corretos nas mensagens de
   batalha e nomes das grutas na ordem natural do português (*"Caverna de Granito da Desgraça"*).
 
@@ -91,13 +91,18 @@ Confira se a sua ROM é a certa (`.nds` sem modificação):
 
 ## 💾 Instalação
 
-Aplique o `.xdelta` na sua ROM americana. O resultado é uma ROM nova; guarde a original.
+Aplique o `.xdelta` na sua ROM americana. Antes, confira se o CRC32 dela é `AACE5E9C` (tabela acima).
 
-- **🌐 No navegador (mais fácil):** abra o [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/), escolha a sua
-  ROM em *ROM file*, o `.xdelta` em *Patch file* e clique em *Apply patch*. Funciona no PC e no celular.
-- **🖥️ No PC:** use o [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher) (Windows, Linux, macOS) ou o
-  `xdelta3` na linha de comando:
+- **🖥️ No Windows (recomendado):** use o [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases). Ele
+  grava por cima do arquivo escolhido, então **use uma cópia da ROM** e guarde a original. Em *Original file*, escolha a
+  cópia; em *XDelta patch*, o `DQ9_PTBR.xdelta`; clique em *Apply patch*. Se a ROM não for a certa, aparece um erro de
+  *checksum*.
+- **🐧 No Linux ou no macOS:** use o `xdelta3` na linha de comando. Ele cria uma ROM nova e também recusa a ROM errada:
   `xdelta3 -d -s "Dragon Quest IX (USA).nds" DQ9_PTBR.xdelta "DQ9_PTBR.nds"`
+- **🌐 No celular ou no navegador:** abra o [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/), escolha a sua
+  ROM em *ROM file*, o `.xdelta` em *Patch file* e clique em *Apply patch*. **⚠️ Ele não avisa quando a ROM é errada:**
+  termina sem erro e entrega um jogo estragado. Por isso, confira o CRC32 **antes** (o da ROM americana, `AACE5E9C`) e
+  **depois** (o da ROM traduzida, que está no `LEIA-ME.txt` do zip).
 - **🎮 Onde jogar:** em qualquer emulador de DS (no melonDS, se o PC permitir, ligue o **JIT** em *Config → Emu
   settings → CPU emulation* para a emulação ficar mais rápida) ou num DS/3DS com flashcard ou TWiLight Menu++.
 - **Para atualizar** a partir de qualquer versão anterior (inclusive a antiga Nomes Originais), aplique o patch novo na
@@ -114,7 +119,8 @@ Saves do jogo em inglês e das versões anteriores funcionam normalmente.
 
 | Sintoma | Causa provável |
 |---|---|
-| O patcher diz que o arquivo não confere | A ROM não é a americana sem modificação (ou já é uma ROM traduzida). Confira o CRC32/MD5 acima. |
+| O Delta Patcher ou o `xdelta3` dá erro de *checksum* ou de *source file* | A ROM não é a americana sem modificação (ou já é uma ROM traduzida). Confira o CRC32 acima. |
+| O Rom Patcher JS terminou sem erro, mas o jogo não abre ou aparece estragado | Ele não avisa quando a ROM é errada. Confira o CRC32 da sua ROM e aplique de novo na americana original. |
 | Textos misturados depois de atualizar | Você carregou um *save state* feito com a versão anterior. Feche o jogo e continue pelo save normal. |
 | Travamento ou tela preta | Abra uma issue informando onde aconteceu. |
 
@@ -130,7 +136,7 @@ Abra uma [issue](../../issues/new/choose) usando o formulário "Erro na traduç�
 - **Fontes livres** usadas no banner: Cinzel e Arimo (licença OFL).
 
 **Como foi feita:** a tradução usou ferramentas de IA. Todo o texto foi traduzido a partir do inglês e conferido com o
-japonês, com o contexto da história e o jeito de falar de cada personagem, medido pixel a pixel para caber na tela e
+japonês, com o contexto da história e o jeito de falar de cada personagem, com as falas medidas para caber na caixa e
 testado no jogo. Se achar uma frase estranha, abra uma [issue](../../issues), porque toda sugestão ajuda.
 
 ## ⚖️ Aviso legal e uso
