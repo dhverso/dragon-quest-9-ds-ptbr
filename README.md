@@ -12,7 +12,7 @@ Tradução de fã do **Dragon Quest IX: Sentinels of the Starry Skies** (Nintend
 **Tradução completa para o português do Brasil**, com menus, história, diálogos, missões, magias, itens,
 monstros, lugares e imagens com texto em português.
 
-*Feita por fãs, para fãs. Gratuita, sem fins lucrativos e sem nenhuma ligação com a Square Enix ou a Nintendo (veja o
+*Feita por fãs, para fãs. Sem fins lucrativos e sem nenhuma ligação com a Square Enix ou a Nintendo (veja o
 aviso legal no fim desta página).*
 
 > ✅ O jogo inteiro está traduzido. Se achar algum problema, abra uma [issue](../../issues).
@@ -46,7 +46,7 @@ e um guia `LEIA-ME.txt`. Como aplicar: veja **💾 Instalação** abaixo.
   **japonês** para entender quem fala com quem, o gênero e a intenção de cada fala. Quando o inglês faz piada, a piada
   foi recriada em português em vez de traduzida ao pé da letra.
 - **Cada personagem fala do seu jeito:** a Stella xinga com "asa" (*"raios de asa!"*), o Sterling fala solto, os
-  sotaques regionais do inglês viraram sotaques leves do Brasil (Pedravia gaúcha, Zere mineira, Porto Llaffan
+  sotaques regionais do inglês viraram sotaques leves do Brasil (Pedravia gaúcha, Copiara mineira, Porto Baleia
   nordestino, Riacho da Losna carioca), e os convidados da Pousada que vêm de outros Dragon Quest falam como nos seus jogos.
 - **Gênero do herói:** as falas concordam com o herói ou a heroína (*"bem-vindo/bem-vinda"*, *"Guardião/Guardiã"*).
 - **Medidas no lugar:** as falas foram medidas pixel a pixel para caber na caixa do DS (3 linhas).
@@ -60,7 +60,7 @@ e um guia `LEIA-ME.txt`. Como aplicar: veja **💾 Instalação** abaixo.
 - **Monstros:** traduzidos, com graça (*Dracky → Draculino · Cruelcumber → Pepinferno · Manguini → Bocarrini*);
   Slime fica, porque já é palavra usada em português.
 - **Lugares com trocadilho:** recriados (*Coffinwell → Covalinda · Stornway → Pedravia · Swinedimples → Porcoverrugas ·
-  Wormwood Creek → Riacho da Losna · The Gittish Empire → Império Brutânico*).
+  Wormwood Creek → Riacho da Losna · Gleeba → Dunária · The Gittish Empire → Império Brutânico*).
 - **Personagens com trocadilho:** *Mayor Laria → Prefeito Malário · Al Capinne → Al Pousone ·
   Grandmaster Wun Tun Punch → Grão-Mestre Yakissoco*.
 
@@ -68,7 +68,7 @@ e um guia `LEIA-ME.txt`. Como aplicar: veja **💾 Instalação** abaixo.
 
 | O quê | Por quê |
 |---|---|
-| Nomes próprios (Stella, Aquila, Erinn, Zere, Gleeba, Apus Major…) | São nomes, iguais em todas as versões do jogo. |
+| Nomes próprios (Stella, Aquila, Erinn, Apus Major…) | São nomes, iguais em todas as versões do jogo. |
 | Logotipo do título e copyright | Arte e marcas registradas. |
 | Créditos (cargos e nomes da equipe) | Ficam como no original. |
 | Falas em francês da Fleurette e da Madame Couteau, em italiano do Morrie e em alemão do Doktor Münster | De propósito, como no original (o sotaque é a piada). |
@@ -141,7 +141,7 @@ testado no jogo. Se achar uma frase estranha, abra uma [issue](../../issues), po
 
 ## ⚖️ Aviso legal e uso
 
-- Esta é uma **tradução feita por fãs, para fãs**, **gratuita** e **sem fins lucrativos**.
+- Esta é uma **tradução feita por fãs, para fãs** e **sem fins lucrativos**.
 - **Não temos nenhuma ligação** com a Square Enix, a Nintendo ou qualquer outra empresa envolvida no jogo. O projeto não
   é oficial, nem aprovado ou apoiado por elas.
 - *Dragon Quest IX: Sentinels of the Starry Skies* e todos os nomes, marcas e personagens pertencem aos seus donos
